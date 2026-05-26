@@ -1,0 +1,995 @@
+{
+  "count": 50,
+  "target_count": 50,
+  "crawl_time": "2026-04-01 12:00:00",
+  "movies": [
+    {
+      "id": "foreign_001",
+      "title": "The Shawshank Redemption",
+      "rating": 9.3,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMDFkYTc0MGEtZmNhMC00ZDIzLWFmNTEtODM1ZmRlYWMwMWFmXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0111161/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Drama"
+      ],
+      "release_date": "1994-09-23",
+      "vote_count": 2700000,
+      "directors": [
+        "Frank Darabont"
+      ],
+      "actors": [
+        "Tim Robbins",
+        "Morgan Freeman",
+        "Bob Gunton"
+      ],
+      "crawl_time": "2026-04-01 12:00:00"
+    },
+    {
+      "id": "foreign_002",
+      "title": "The Godfather",
+      "rating": 9.2,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BM2MyNjYxNmUtYTAwNi00MTYxLWJmNWYtYzZlODY3ZTk3OTFlXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0068646/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Crime",
+        "Drama"
+      ],
+      "release_date": "1972-03-24",
+      "vote_count": 1800000,
+      "directors": [
+        "Francis Ford Coppola"
+      ],
+      "actors": [
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan"
+      ],
+      "crawl_time": "2026-04-01 12:01:00",
+      "cover_local": "movie_covers\\foreign_002.jpg"
+    },
+    {
+      "id": "foreign_003",
+      "title": "The Dark Knight",
+      "rating": 9.0,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0468569/",
+      "regions": [
+        "United States",
+        "United Kingdom"
+      ],
+      "types": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "release_date": "2008-07-18",
+      "vote_count": 2600000,
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "actors": [
+        "Christian Bale",
+        "Heath Ledger",
+        "Aaron Eckhart"
+      ],
+      "crawl_time": "2026-04-01 12:02:00",
+      "cover_local": "movie_covers\\foreign_003.jpg"
+    },
+    {
+      "id": "foreign_004",
+      "title": "The Godfather Part II",
+      "rating": 9.0,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMWMwMGQzZTItY2JlNC00OWZiLWIyMDctNDk2ZDQ2YjRjMWQ0XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0071562/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Crime",
+        "Drama"
+      ],
+      "release_date": "1974-12-20",
+      "vote_count": 1200000,
+      "directors": [
+        "Francis Ford Coppola"
+      ],
+      "actors": [
+        "Al Pacino",
+        "Robert De Niro",
+        "Robert Duvall"
+      ],
+      "crawl_time": "2026-04-01 12:03:00",
+      "cover_local": "movie_covers\\foreign_004.jpg"
+    },
+    {
+      "id": "foreign_005",
+      "title": "12 Angry Men",
+      "rating": 9.0,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMWU4N2FjNzYtNTVkNC00NzQ0LTg0MjAtYTJlMjFhNGUxZDFmXkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0050083/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Crime",
+        "Drama"
+      ],
+      "release_date": "1957-04-13",
+      "vote_count": 700000,
+      "directors": [
+        "Sidney Lumet"
+      ],
+      "actors": [
+        "Henry Fonda",
+        "Lee J. Cobb",
+        "Martin Balsam"
+      ],
+      "crawl_time": "2026-04-01 12:04:00",
+      "cover_local": "movie_covers\\foreign_005.jpg"
+    },
+    {
+      "id": "foreign_006",
+      "title": "Schindler's List",
+      "rating": 9.0,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNDE4OTMxMTctNmRhYy00NWE2LTg3YzItYTk3M2UwOTU5Njg4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0108052/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "release_date": "1993-12-15",
+      "vote_count": 1400000,
+      "directors": [
+        "Steven Spielberg"
+      ],
+      "actors": [
+        "Liam Neeson",
+        "Ben Kingsley",
+        "Ralph Fiennes"
+      ],
+      "crawl_time": "2026-04-01 12:05:00",
+      "cover_local": "movie_covers\\foreign_006.jpg"
+    },
+    {
+      "id": "foreign_007",
+      "title": "The Lord of the Rings: The Return of the King",
+      "rating": 8.9,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNzA5ZDNlZWMtM2NhNS00NDJjLTk4NDItYTRmY2EwMWZlMTY3XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0167260/",
+      "regions": [
+        "New Zealand",
+        "United States"
+      ],
+      "types": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "release_date": "2003-12-17",
+      "vote_count": 1700000,
+      "directors": [
+        "Peter Jackson"
+      ],
+      "actors": [
+        "Elijah Wood",
+        "Viggo Mortensen",
+        "Ian McKellen"
+      ],
+      "crawl_time": "2026-04-01 12:06:00",
+      "cover_local": "movie_covers\\foreign_007.jpg"
+    },
+    {
+      "id": "foreign_008",
+      "title": "Pulp Fiction",
+      "rating": 8.9,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0110912/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Crime",
+        "Drama"
+      ],
+      "release_date": "1994-10-14",
+      "vote_count": 1900000,
+      "directors": [
+        "Quentin Tarantino"
+      ],
+      "actors": [
+        "John Travolta",
+        "Uma Thurman",
+        "Samuel L. Jackson"
+      ],
+      "crawl_time": "2026-04-01 12:07:00",
+      "cover_local": "movie_covers\\foreign_008.jpg"
+    },
+    {
+      "id": "foreign_009",
+      "title": "The Good, the Bad and the Ugly",
+      "rating": 8.8,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNjJlYmNkZGUtM2NhYy00MjlmLTgxNmMtN2Q2OTg0ZWE1N2RmXkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0060196/",
+      "regions": [
+        "Italy",
+        "Spain",
+        "West Germany"
+      ],
+      "types": [
+        "Western"
+      ],
+      "release_date": "1966-12-23",
+      "vote_count": 900000,
+      "directors": [
+        "Sergio Leone"
+      ],
+      "actors": [
+        "Clint Eastwood",
+        "Eli Wallach",
+        "Lee Van Cleef"
+      ],
+      "crawl_time": "2026-04-01 12:08:00"
+    },
+    {
+      "id": "foreign_010",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "rating": 8.8,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BN2EyZjM3NzUtNWUzMi00MTgxLWI0NTctMzY4M2VlOTdjZWRiXkEyXkFqcGdeQXVyNDUzOTQ5MjY@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0120737/",
+      "regions": [
+        "New Zealand",
+        "United States"
+      ],
+      "types": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "release_date": "2001-12-19",
+      "vote_count": 1800000,
+      "directors": [
+        "Peter Jackson"
+      ],
+      "actors": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Orlando Bloom"
+      ],
+      "crawl_time": "2026-04-01 12:09:00",
+      "cover_local": "movie_covers\\foreign_010.jpg"
+    },
+    {
+      "id": "foreign_011",
+      "title": "Forrest Gump",
+      "rating": 8.8,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNWIwODRlZTUtY2U3ZS00Yzg1LWJjYjQtNTczZGJjYjMgMjRkYzU5OGUxOTgzXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0109830/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Drama",
+        "Romance"
+      ],
+      "release_date": "1994-07-06",
+      "vote_count": 2100000,
+      "directors": [
+        "Robert Zemeckis"
+      ],
+      "actors": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise"
+      ],
+      "crawl_time": "2026-04-01 12:10:00"
+    },
+    {
+      "id": "foreign_012",
+      "title": "Fight Club",
+      "rating": 8.8,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNDIzYjBiNjUtNTVjOC00NzY5LTgwNmUtNmYwNmI4YzMzNmM3XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0137523/",
+      "regions": [
+        "Germany",
+        "United States"
+      ],
+      "types": [
+        "Drama"
+      ],
+      "release_date": "1999-10-15",
+      "vote_count": 1900000,
+      "directors": [
+        "David Fincher"
+      ],
+      "actors": [
+        "Brad Pitt",
+        "Edward Norton",
+        "Helena Bonham Carter"
+      ],
+      "crawl_time": "2026-04-01 12:11:00"
+    },
+    {
+      "id": "foreign_013",
+      "title": "Inception",
+      "rating": 8.8,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt1375666/",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "types": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "release_date": "2010-07-16",
+      "vote_count": 2300000,
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "actors": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Ellen Page"
+      ],
+      "crawl_time": "2026-04-01 12:12:00",
+      "cover_local": "movie_covers\\foreign_013.jpg"
+    },
+    {
+      "id": "foreign_014",
+      "title": "The Matrix",
+      "rating": 8.7,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNzQzOTk3OTAtNDQ0Zi00ZTVkLWI0MTEtMDllZjNkYzNjNTc4L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0133093/",
+      "regions": [
+        "Australia",
+        "United States"
+      ],
+      "types": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "release_date": "1999-03-31",
+      "vote_count": 1800000,
+      "directors": [
+        "Lana Wachowski",
+        "Lilly Wachowski"
+      ],
+      "actors": [
+        "Keanu Reeves",
+        "Laurence Fishburne",
+        "Carrie-Anne Moss"
+      ],
+      "crawl_time": "2026-04-01 12:13:00",
+      "cover_local": "movie_covers\\foreign_014.jpg"
+    },
+    {
+      "id": "foreign_015",
+      "title": "Goodfellas",
+      "rating": 8.7,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BY2NkZjEzMDgtN2RjYy00YzM1LWI4ZmQtMjIwYjFjNmI3ZGEwXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0099685/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "release_date": "1990-09-19",
+      "vote_count": 1200000,
+      "directors": [
+        "Martin Scorsese"
+      ],
+      "actors": [
+        "Robert De Niro",
+        "Ray Liotta",
+        "Joe Pesci"
+      ],
+      "crawl_time": "2026-04-01 12:14:00",
+      "cover_local": "movie_covers\\foreign_015.jpg"
+    },
+    {
+      "id": "foreign_016",
+      "title": "One Flew Over the Cuckoo's Nest",
+      "rating": 8.7,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BZjA0OWVhOTgtYWQ2Ni00ODNkLTkyNGYtOTllZWFkMDlmNjU2XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0073486/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Drama"
+      ],
+      "release_date": "1975-11-19",
+      "vote_count": 1000000,
+      "directors": [
+        "Milos Forman"
+      ],
+      "actors": [
+        "Jack Nicholson",
+        "Louise Fletcher",
+        "Michael Berryman"
+      ],
+      "crawl_time": "2026-04-01 12:15:00"
+    },
+    {
+      "id": "foreign_017",
+      "title": "Seven Samurai",
+      "rating": 8.7,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BOWQ0ZmE5ODUtMzBhMi00N2NiLTkxZDEtN2I1ZDA5ZDVkZTdjXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0047478/",
+      "regions": [
+        "Japan"
+      ],
+      "types": [
+        "Action",
+        "Drama"
+      ],
+      "release_date": "1954-04-26",
+      "vote_count": 500000,
+      "directors": [
+        "Akira Kurosawa"
+      ],
+      "actors": [
+        "Toshirô Mifune",
+        "Takashi Shimura",
+        "Keiko Tsushima"
+      ],
+      "crawl_time": "2026-04-01 12:16:00"
+    },
+    {
+      "id": "foreign_018",
+      "title": "Se7en",
+      "rating": 8.6,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BOTUwODM5MTctZjczMi00OTk4LTg3NWUtNmVhMTAzNTNjYjcyXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0114369/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "release_date": "1995-09-22",
+      "vote_count": 1600000,
+      "directors": [
+        "David Fincher"
+      ],
+      "actors": [
+        "Morgan Freeman",
+        "Brad Pitt",
+        "Kevin Spacey"
+      ],
+      "crawl_time": "2026-04-01 12:17:00",
+      "cover_local": "movie_covers\\foreign_018.jpg"
+    },
+    {
+      "id": "foreign_019",
+      "title": "The Silence of the Lambs",
+      "rating": 8.6,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNjNhZTk0ZmEtNjJhMi00YzFlLWE1MmEtY2JlMjk3NTYyMjA3XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0102926/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "release_date": "1991-02-14",
+      "vote_count": 1500000,
+      "directors": [
+        "Jonathan Demme"
+      ],
+      "actors": [
+        "Jodie Foster",
+        "Anthony Hopkins",
+        "Lawrence A. Bonney"
+      ],
+      "crawl_time": "2026-04-01 12:18:00"
+    },
+    {
+      "id": "foreign_020",
+      "title": "Saving Private Ryan",
+      "rating": 8.6,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BZjhkMDM4MWItZTVjOC00ZDRhLThmYTAtM2I3NTkwMTMyNzhhXkEyXkFqcGdeQXVyNDYyMDk5MTU@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0120815/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Drama",
+        "War"
+      ],
+      "release_date": "1998-07-24",
+      "vote_count": 1400000,
+      "directors": [
+        "Steven Spielberg"
+      ],
+      "actors": [
+        "Tom Hanks",
+        "Matt Damon",
+        "Tom Sizemore"
+      ],
+      "crawl_time": "2026-04-01 12:19:00"
+    },
+    {
+      "id": "foreign_021",
+      "title": "Interstellar",
+      "rating": 8.6,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0816692/",
+      "regions": [
+        "United Kingdom",
+        "United States",
+        "Canada"
+      ],
+      "types": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "release_date": "2014-11-07",
+      "vote_count": 1800000,
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "actors": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain"
+      ],
+      "crawl_time": "2026-04-01 12:20:00"
+    },
+    {
+      "id": "foreign_022",
+      "title": "The Prestige",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMjA4NDI0MTIxNF5BMl5BanBnXkFtZTYwNTM0MzY2._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0482571/",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "types": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "release_date": "2006-10-20",
+      "vote_count": 1300000,
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "actors": [
+        "Hugh Jackman",
+        "Christian Bale",
+        "Michael Caine"
+      ],
+      "crawl_time": "2026-04-01 12:21:00",
+      "cover_local": "movie_covers\\foreign_022.jpg"
+    },
+    {
+      "id": "foreign_023",
+      "title": "The Departed",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTQ4N15BMl5BanBnXkFtZTYwNjQ4NjY3._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0407887/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "release_date": "2006-10-06",
+      "vote_count": 1400000,
+      "directors": [
+        "Martin Scorsese"
+      ],
+      "actors": [
+        "Leonardo DiCaprio",
+        "Matt Damon",
+        "Jack Nicholson"
+      ],
+      "crawl_time": "2026-04-01 12:22:00"
+    },
+    {
+      "id": "foreign_024",
+      "title": "The Lion King",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BYTYxNGMyZTYtMjE3MS00MzNjLWFjNmYtMDk3N2FmM2JiM2M1XkEyXkFqcGdeQXVyNjY5NDU4NzI@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0110357/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Animation",
+        "Adventure",
+        "Drama"
+      ],
+      "release_date": "1994-06-24",
+      "vote_count": 1200000,
+      "directors": [
+        "Roger Allers",
+        "Rob Minkoff"
+      ],
+      "actors": [
+        "Matthew Broderick",
+        "Jeremy Irons",
+        "James Earl Jones"
+      ],
+      "crawl_time": "2026-04-01 12:23:00",
+      "cover_local": "movie_covers\\foreign_024.jpg"
+    },
+    {
+      "id": "foreign_025",
+      "title": "Gladiator",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMDliMmNhNDEtODUyOS00MjNlLTgxODEtN2U3NzIxMGJhNjAxXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0172495/",
+      "regions": [
+        "United States",
+        "United Kingdom"
+      ],
+      "types": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "release_date": "2000-05-05",
+      "vote_count": 1400000,
+      "directors": [
+        "Ridley Scott"
+      ],
+      "actors": [
+        "Russell Crowe",
+        "Joaquin Phoenix",
+        "Connie Nielsen"
+      ],
+      "crawl_time": "2026-04-01 12:24:00"
+    },
+    {
+      "id": "foreign_026",
+      "title": "American History X",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNzY2NTAwMTU1OF5BMl5BanBnXkFtZTgwMzQ5ODQ3MDE@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0120586/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Crime",
+        "Drama"
+      ],
+      "release_date": "1998-10-30",
+      "vote_count": 1000000,
+      "directors": [
+        "Tony Kaye"
+      ],
+      "actors": [
+        "Edward Norton",
+        "Edward Furlong",
+        "Beverly D'Angelo"
+      ],
+      "crawl_time": "2026-04-01 12:25:00"
+    },
+    {
+      "id": "foreign_027",
+      "title": "The Green Mile",
+      "rating": 8.6,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMTUxMzQyNjA5MF5BMl5BanBnXkFtZTYwOTU2NTY3._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0120689/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Crime",
+        "Drama",
+        "Fantasy"
+      ],
+      "release_date": "1999-12-10",
+      "vote_count": 1300000,
+      "directors": [
+        "Frank Darabont"
+      ],
+      "actors": [
+        "Tom Hanks",
+        "Michael Clarke Duncan",
+        "David Morse"
+      ],
+      "crawl_time": "2026-04-01 12:26:00",
+      "cover_local": "movie_covers\\foreign_027.jpg"
+    },
+    {
+      "id": "foreign_028",
+      "title": "The Pianist",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMzMwMTM4MDM3N15BMl5BanBnXkFtZTYwMzAwODc3._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0253474/",
+      "regions": [
+        "France",
+        "Germany",
+        "Poland",
+        "United Kingdom"
+      ],
+      "types": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "release_date": "2002-09-25",
+      "vote_count": 1000000,
+      "directors": [
+        "Roman Polanski"
+      ],
+      "actors": [
+        "Adrien Brody",
+        "Thomas Kretschmann",
+        "Frank Finlay"
+      ],
+      "crawl_time": "2026-04-01 12:27:00"
+    },
+    {
+      "id": "foreign_029",
+      "title": "The Intouchables",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMTYxNDA3MDQwNl5BMl5BanBnXkFtZTcwNTU4MTc3Nw@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt1675434/",
+      "regions": [
+        "France"
+      ],
+      "types": [
+        "Biography",
+        "Comedy",
+        "Drama"
+      ],
+      "release_date": "2011-11-02",
+      "vote_count": 1100000,
+      "directors": [
+        "Olivier Nakache",
+        "Éric Toledano"
+      ],
+      "actors": [
+        "François Cluzet",
+        "Omar Sy",
+        "Anne Le Ny"
+      ],
+      "crawl_time": "2026-04-01 12:28:00"
+    },
+    {
+      "id": "foreign_030",
+      "title": "Modern Times",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BOWQ2OTQ4NDItM2M1MC00YzFjLWIyNTAtZmRiMTc4NzNiMDc5XkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0027977/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "release_date": "1936-02-05",
+      "vote_count": 400000,
+      "directors": [
+        "Charles Chaplin"
+      ],
+      "actors": [
+        "Charles Chaplin",
+        "Paulette Goddard",
+        "Henry Bergman"
+      ],
+      "crawl_time": "2026-04-01 12:29:00"
+    },
+    {
+      "id": "foreign_031",
+      "title": "City of God",
+      "rating": 8.6,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMTIwMTc3OTQwM15BMl5BanBnXkFtZTcwOTkxOTY1MQ@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0317248/",
+      "regions": [
+        "Brazil"
+      ],
+      "types": [
+        "Crime",
+        "Drama"
+      ],
+      "release_date": "2002-08-30",
+      "vote_count": 800000,
+      "directors": [
+        "Fernando Meirelles",
+        "Kátia Lund"
+      ],
+      "actors": [
+        "Alexandre Rodrigues",
+        "Leandro Firmino",
+        "Phellipe Haagensen"
+      ],
+      "crawl_time": "2026-04-01 12:30:00"
+    },
+    {
+      "id": "foreign_032",
+      "title": "Whiplash",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BOTA5NDZlZGUtMjAxOS00YjIxLTkyNDgtYThhNjc2OTVkZWE4XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt2582802/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Drama",
+        "Music"
+      ],
+      "release_date": "2014-10-10",
+      "vote_count": 1000000,
+      "directors": [
+        "Damien Chazelle"
+      ],
+      "actors": [
+        "Miles Teller",
+        "J.K. Simmons",
+        "Melissa Benoist"
+      ],
+      "crawl_time": "2026-04-01 12:31:00"
+    },
+    {
+      "id": "foreign_033",
+      "title": "The Lives of Others",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMTc5ZjYwMDYtYzU1Mi00N2Y2LTkwODgtNWY2M2Q3YjY1ZGEwXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0405094/",
+      "regions": [
+        "Germany"
+      ],
+      "types": [
+        "Drama",
+        "Thriller"
+      ],
+      "release_date": "2006-03-23",
+      "vote_count": 700000,
+      "directors": [
+        "Florian Henckel von Donnersmarck"
+      ],
+      "actors": [
+        "Ulrich Mühe",
+        "Martina Gedeck",
+        "Sebastian Koch"
+      ],
+      "crawl_time": "2026-04-01 12:32:00"
+    },
+    {
+      "id": "foreign_034",
+      "title": "The Usual Suspects",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNDk1MDM1NDYwOF5BMl5BanBnXkFtZTcwNjc4Mjg2NA@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0114814/",
+      "regions": [
+        "Germany",
+        "United States"
+      ],
+      "types": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "release_date": "1995-08-16",
+      "vote_count": 1100000,
+      "directors": [
+        "Bryan Singer"
+      ],
+      "actors": [
+        "Kevin Spacey",
+        "Gabriel Byrne",
+        "Chazz Palminteri"
+      ],
+      "crawl_time": "2026-04-01 12:33:00"
+    },
+    {
+      "id": "foreign_035",
+      "title": "Casablanca",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BY2IzZGY2YmEtYzljNS00NTM5LTgwMzMtYjcyMGJhZTlkM2U4XkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0034583/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "release_date": "1942-11-26",
+      "vote_count": 800000,
+      "directors": [
+        "Michael Curtiz"
+      ],
+      "actors": [
+        "Humphrey Bogart",
+        "Ingrid Bergman",
+        "Paul Henreid"
+      ],
+      "crawl_time": "2026-04-01 12:34:00"
+    },
+    {
+      "id": "foreign_036",
+      "title": "Back to the Future",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BZmU0M2Y1OGUtZjIxNi00ZjBkLTg1MjgtOWIyNThiZWIwYjRiXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0088763/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "release_date": "1985-07-03",
+      "vote_count": 1300000,
+      "directors": [
+        "Robert Zemeckis"
+      ],
+      "actors": [
+        "Michael J. Fox",
+        "Christopher Lloyd",
+        "Lea Thompson"
+      ],
+      "crawl_time": "2026-04-01 12:35:00"
+    },
+    {
+      "id": "foreign_037",
+      "title": "Psycho",
+      "rating": 8.5,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BNTQwNDM1YzItNDAxYi00OWY5LTk4NjMtOTJhMDU1ZWYwMDk2XkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0054215/",
+      "regions": [
+        "United States"
+      ],
+      "types": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "release_date": "1960-09-08",
+      "vote_count": 1000000,
+      "directors": [
+        "Alfred Hitchcock"
+      ],
+      "actors": [
+        "Anthony Perkins",
+        "Janet Leigh",
+        "Vera Miles"
+      ],
+      "crawl_time": "2026-04-01 12:36:00"
+    },
+    {
+      "id": "foreign_038",
+      "title": "Raiders of the Lost Ark",
+      "rating": 8.4,
+      "cover_url": "https://m.media-amazon.com/images/M/MV5BMjA0ODEzMTc1Nl5BMl5BanBnXkFtZTcwODM2MjAxNA@@._V1_SX300.jpg",
+      "url": "https://www.imdb.com/title/tt0082971/",
+      "regions": [
+        "United States"
+      ],
+      "cover_local": "movie_covers\\foreign_038.jpg"
+    }
+  ]
+}
